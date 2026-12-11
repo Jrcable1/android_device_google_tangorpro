@@ -12,6 +12,8 @@ DEVICE_CODENAME := tangorpro
 DEVICE_PATH := device/google/tangorpro
 VENDOR_PATH := vendor/google/tangorpro
 $(call inherit-product, $(DEVICE_PATH)/aosp_$(DEVICE_CODENAME).mk)
+# setup dalvik vm configs.
+$(call inherit-product, frameworks/native/build/phone-xhdpi-8192-dalvik-heap.mk)
 
 # Device identifier. This must come after all inclusions
 PRODUCT_NAME := rr_$(DEVICE_CODENAME)
