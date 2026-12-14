@@ -22,6 +22,11 @@ include device/google/gs201/common.mk
 -include packages/apps/PixelParts/device.mk
 
 # GMS
+ifeq ($(WITH_GMS),true)
+GMS_MAKEFILE=gms_full_tablet_wifionly.mk
+endif
+
+# GMS
 WITH_GMS_COMMS_SUITE := false
 
 # Lights HAL
